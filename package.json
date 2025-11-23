@@ -9,9 +9,11 @@
   "description": "",
   "devDependencies": {
     "@playwright/test": "^1.56.1",
+    "@types/lodash.merge": "^4.6.9",
     "@types/node": "^24.10.1"
   },
   "dependencies": {
-    "dotenv": "^17.2.3"
+    "dotenv": "^17.2.3",
+    "lodash.merge": "^4.6.2"
   }
 }

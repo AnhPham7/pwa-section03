@@ -1,0 +1,21 @@
+{
+  "common": {
+    "suite_config": {
+      "username": "pwa_student"
+    },
+    "case_config": {}
+  },
+  "by_env": {
+    "dev": {
+      "suite_config": {
+        "password": "5fNDeu^z@Fr$52Xj7ZoC9nlO"
+      },
+      "case_config": {}
+    },
+    "production": {
+      "suite_config": {
+        "password": "e9mmPlqvT0D07bSLHydmijTn"
+      }
+    }
+  }
+}
